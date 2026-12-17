@@ -1,0 +1,42 @@
+# Segredos, configuracoes de ambiente e credenciais
+.env
+.env.*
+!.env.example
+API KEY*
+device.auth
+provisioning.json
+employee.json
+*.key
+*.pem
+
+# Perfis locais e dados operacionais
+hd_profiles/
+hd_profiles_prod/
+Pendentes/
+data/
+reports/
+*.csv
+
+# Backups e logs
+*.backup*
+*.log
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python / PyInstaller
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+build/
+dist/
+*.exe
+*.spec.bak
+
+# SO / Editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
